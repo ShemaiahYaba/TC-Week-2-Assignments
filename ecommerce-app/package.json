@@ -1,0 +1,14 @@
+{
+  "name": "mini-ecommerce-app",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Mini ecommerce application with ESM module structure",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["ecommerce", "esm", "modules"],
+  "author": "",
+  "license": "MIT"
+}
